@@ -1,0 +1,44 @@
+<Window x:Class="GasStationSimulator.AnalyticsLegendWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Общая легенда аналитики" Height="460" Width="420"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="CanResizeWithGrip"
+        MinHeight="360" MinWidth="360">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Легенда линий (общая для всех графиков)" FontWeight="Bold" Margin="0,0,0,8"/>
+        <Border Grid.Row="1" BorderBrush="#D5D5D5" BorderThickness="1" CornerRadius="4" Padding="6">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl ItemsSource="{Binding SeriesLegendItems}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <DockPanel Margin="0,2,0,2">
+                                <Rectangle Width="18" Height="10" Fill="{Binding Color}" Stroke="Black" StrokeThickness="0.4" Margin="0,0,8,0"/>
+                                <TextBlock Text="{Binding Label}" VerticalAlignment="Center"/>
+                            </DockPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Border>
+
+        <TextBlock Grid.Row="2" Text="Датчики" FontWeight="Bold" Margin="0,12,0,8"/>
+        <Border Grid.Row="3" BorderBrush="#D5D5D5" BorderThickness="1" CornerRadius="4" Padding="8">
+            <StackPanel>
+                <TextBlock Text="• Уровень топлива (л)" Margin="0,2,0,2"/>
+                <TextBlock Text="• Расход (л/с)" Margin="0,2,0,2"/>
+                <TextBlock Text="• Давление (бар)" Margin="0,2,0,2"/>
+                <TextBlock Text="• Температура (°C)" Margin="0,2,0,2"/>
+                <TextBlock Text="• Утечки (ppm)" Margin="0,2,0,2"/>
+                <TextBlock Text="• Напряжение (В)" Margin="0,2,0,2"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

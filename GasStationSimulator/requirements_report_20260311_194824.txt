@@ -1,0 +1,12 @@
+﻿
+Check                            Status Details                                
+-----                            ------ -------                                
+OS architecture (x64)            OK     x64 OS detected                        
+Windows version (10/11+)         OK     Майкрософт Windows 11 Pro (10.0.26200) 
+GasStationSimulator.exe exists   FAIL   File not found: W:\Grok_Test_RTS v7\...
+e_sqlite3.dll exists             FAIL   File not found: W:\Grok_Test_RTS v7\...
+Microsoft Visual C++ Runtime x64 OK     Installed (v14.44.35211.00)            
+Ready to launch                  FAIL   Main EXE is missing                    
+
+
+

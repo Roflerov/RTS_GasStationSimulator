@@ -1,0 +1,13 @@
+﻿
+Check                              Status Details                              
+-----                              ------ -------                              
+OS architecture (x64)              OK     x64 OS detected                      
+Windows version (10/11+)           OK     Майкрософт Windows 11 Pro (10.0.26...
+GasStationSimulator.exe exists     OK     W:\Grok_Test_RTS v7\GasStationSimu...
+e_sqlite3.dll exists               OK     W:\Grok_Test_RTS v7\GasStationSimu...
+EXE blocked flag (Zone.Identifier) OK     No blocked flag detected             
+Microsoft Visual C++ Runtime x64   OK     Installed (v14.44.35211.00)          
+Ready to launch                    OK     You can run GasStationSimulator.exe  
+
+
+
